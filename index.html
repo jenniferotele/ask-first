@@ -1,207 +1,420 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ask First: questions to bring before a GLP-1 decision</title>
 <meta name="description" content="A GLP-1 decision is a medical decision. Five questions to bring to a qualified professional, facts with sources, and where to start at Baylor Health Services.">
-<meta name="theme-color" content="#0F4C5C">
 <meta property="og:title" content="Ask First. Decide informed.">
 <meta property="og:description" content="A GLP-1 decision is a medical decision. Five questions to bring to a qualified professional.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F4C5C'/%3E%3Crect x='12' y='14' width='40' height='30' rx='9' fill='%23FFF8F0'/%3E%3Cpath d='M20 42L16 54L32 42Z' fill='%23FFF8F0'/%3E%3Ctext x='32' y='37' font-family='Georgia,serif' font-size='24' font-weight='700' text-anchor='middle' fill='%230F4C5C'%3E?%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0F4C5C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
+/* ===== COLORS: change these hex values to retune the whole site ===== */
 :root{
-  --teal:#0F4C5C; --cream:#FFF8F0; --clay:#B8432B; --gold:#F4B942; --mist:#DDEBE4; --ink:#1B2B30;
-  --bg:var(--cream); --surface:#FFFFFF; --surface2:var(--mist); --text:var(--ink); --head:var(--teal); --link:#0B5A6E; --line:#C9C2B8;
-  --serif:Fraunces,Georgia,'Times New Roman',serif; --sans:'DM Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  --teal:#0F4C5C;       /* primary (matches the site's theme color) */
+  --teal-dark:#0A3541;
+  --teal-mid:#2C7385;
+  --tint:#E3EEF1;
+  --tint-2:#F0F6F7;
+  --cream:#FAF7F2;
+  --ink:#10262D;
+  --gold:#E9B949;       /* small accent only */
+  --white:#fff;
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --r:20px;
 }
-@media (prefers-color-scheme: dark){
-  :root{ --bg:#0E2A31; --surface:#163840; --surface2:#1B4650; --text:#FFF8F0; --head:#F4B942; --link:#9FD6E3; --line:#2D5560; }
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-underline-offset:3px}
+a:hover{color:var(--teal-mid)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:var(--ink);padding:10px 16px;border-radius:8px;z-index:100;font-weight:700}
+.skip:focus{left:12px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;letter-spacing:-.01em;color:var(--teal)}
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(250,247,242,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(15,76,92,.14)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:700;font-size:20px;color:var(--teal);text-decoration:none}
+.brand i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--teal);color:var(--gold);font-style:normal;font-size:17px}
+.links{display:flex;gap:6px;align-items:center}
+.links a{font-size:14px;font-weight:500;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:99px}
+.links a:hover{background:var(--tint)}
+.links a.pill{background:var(--teal);color:var(--white)}
+.links a.pill:hover{background:var(--teal-dark)}
+@media(max-width:760px){.links a:not(.pill){display:none}}
+/* hero */
+.hero{background:var(--teal);color:var(--white);position:relative;overflow:hidden;padding:84px 0 96px}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%}
+.hero::before{width:520px;height:520px;right:-140px;top:-180px;background:var(--teal-mid);opacity:.5}
+.hero::after{width:240px;height:240px;right:120px;bottom:-110px;border:2px solid var(--gold);opacity:.7}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+.hero h1{color:var(--white);font-size:clamp(40px,7vw,78px);max-width:780px}
+.tag{font-family:var(--serif);font-style:italic;font-size:clamp(22px,3vw,32px);color:var(--gold);margin:22px 0 18px}
+.hero p.lead{font-size:19px;max-width:600px;color:#DCEBEE}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 15px var(--sans);padding:14px 24px;border-radius:99px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:var(--gold);color:var(--ink)}
+.btn.gold:hover{color:var(--ink);box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.btn.ghost{border-color:rgba(255,255,255,.6);color:var(--white);background:transparent}
+.btn.ghost:hover{background:rgba(255,255,255,.1);color:var(--white)}
+.btn.line{border-color:var(--teal);color:var(--teal);background:transparent}
+.btn.line:hover{background:var(--teal);color:var(--white)}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:38px;font-size:14px;color:#CFE3E8}
+.trust span::before{content:"✓";color:var(--gold);font-weight:700;margin-right:8px}
+/* sections */
+section{padding:88px 0}
+.kick{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-mid);margin-bottom:12px}
+h2{font-size:clamp(32px,5vw,52px);margin-bottom:14px}
+.lede{max-width:640px;font-size:18px;color:#34505A;margin-bottom:40px}
+/* questions */
+.qs{list-style:none;padding:0;display:grid;gap:12px;counter-reset:q}
+.qs li{counter-increment:q;display:flex;gap:20px;align-items:flex-start;background:var(--white);border:1px solid rgba(15,76,92,.14);border-radius:var(--r);padding:22px 26px;box-shadow:0 1px 0 rgba(15,76,92,.05)}
+.qs li::before{content:counter(q);flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--teal);color:var(--gold);font:700 20px var(--serif)}
+.qs .q-text{font-family:var(--serif);font-size:clamp(18px,2.2vw,22px);font-weight:500;color:var(--ink);line-height:1.35;padding-top:5px}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;align-items:center}
+.toast{font-size:14px;font-weight:700;color:var(--teal-mid);opacity:0;transition:opacity .2s}
+.toast.on{opacity:1}
+/* facts */
+.facts{background:var(--tint)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:20px}
+.fact{background:var(--white);border-radius:var(--r);padding:30px;display:flex;flex-direction:column;border:1px solid rgba(15,76,92,.12)}
+.fact .n{font:700 13px var(--sans);letter-spacing:.14em;color:var(--teal-mid);text-transform:uppercase;margin-bottom:10px}
+.fact h3{font-size:26px;margin-bottom:12px}
+.fact p{margin-bottom:14px}
+.big{font-family:var(--serif);font-weight:700;color:var(--teal);font-size:56px;line-height:1;margin:2px 0 8px;display:block}
+.big small{font:500 15px var(--sans);color:#34505A;display:block;margin-top:6px}
+.src{font-size:14px;color:#46626B;margin-top:auto;padding-top:6px}
+.next{margin-top:14px;background:var(--tint-2);border-left:4px solid var(--gold);padding:12px 16px;border-radius:0 12px 12px 0;font-weight:500;font-size:15px}
+.next b{color:var(--teal);margin-right:4px}
+.fact.wide{grid-column:1/-1}
+/* baylor */
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:8px}
+.info div{background:var(--white);border:1px solid rgba(15,76,92,.14);border-radius:var(--r);padding:24px}
+.info h4{font:700 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--teal-mid);margin-bottom:8px}
+.info p{font-size:16px}
+.info .phone{font:700 26px var(--serif);display:block;color:var(--teal);text-decoration:none;margin-bottom:6px}
+.note{margin-top:24px;background:var(--teal);color:#DCEBEE;border-radius:var(--r);padding:26px 30px;font-size:16px;max-width:none}
+.note strong{color:var(--gold)}
+/* split cards */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.card{border-radius:var(--r);padding:34px;border:1px solid rgba(15,76,92,.16);background:var(--white)}
+.card h2{font-size:34px}
+.card.dark{background:var(--teal);color:#DCEBEE;border:0}
+.card.dark h2{color:var(--white)}
+.card.dark a{color:var(--gold)}
+.helpline{font:700 30px var(--serif);display:inline-block;margin:6px 0 4px;text-decoration:none}
+.crisis{margin-top:20px;background:var(--gold);color:var(--ink);border-radius:var(--r);padding:22px 28px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.crisis strong{font:700 24px var(--serif)}
+.crisis a{color:var(--ink);font:700 34px var(--serif);text-decoration:none;background:var(--white);padding:4px 22px;border-radius:99px}
+.privacy{margin-top:22px;font-size:15px;color:#46626B}
+/* sources */
+.sources{background:var(--white);border-top:1px solid rgba(15,76,92,.14)}
+.sources ol{padding-left:22px;font-size:15px;color:#34505A}
+.sources li{margin:10px 0;padding-left:6px;word-break:break-word}
+footer{background:var(--teal-dark);color:#B7D0D6;padding:50px 0;font-size:14px}
+footer .motto{font:italic 600 26px var(--serif);color:var(--gold);margin-bottom:14px}
+footer p{max-width:720px}
+
+/* ===== interactive layer ===== */
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:60;transition:width .1s}
+.links a.on:not(.pill){background:var(--tint);color:var(--teal);font-weight:700}
+.badge{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;margin-left:6px;border-radius:99px;background:var(--gold);color:var(--ink);font-size:12px;font-weight:700}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+.qs li{align-items:center;transition:opacity .2s,border-color .2s}
+.qs li.off{opacity:.5}
+.qlab{flex:1;display:flex;gap:16px;align-items:center;justify-content:space-between;cursor:pointer}
+.qlab .q-text{padding-top:0}
+.qlab input{appearance:none;-webkit-appearance:none;flex:none;width:30px;height:30px;border:2px solid var(--teal);border-radius:9px;background:var(--white);display:grid;place-items:center;cursor:pointer;margin:0}
+.qlab input:checked{background:var(--teal)}
+.qlab input:checked::after{content:"\2713";color:var(--gold);font:700 18px var(--sans)}
+.hint{font-size:15px;color:#46626B;margin:18px 0 22px}
+.panel{background:var(--white);border:2px solid var(--teal);border-radius:var(--r);padding:30px;margin-top:8px;scroll-margin-top:90px}
+.panel h3{font-size:30px;margin-bottom:6px}
+.panel .sub{font-size:15px;color:#46626B;margin-bottom:20px}
+.addrow{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.addrow input{flex:1;min-width:220px;font:16px var(--sans);padding:13px 18px;border:2px solid rgba(15,76,92,.3);border-radius:99px;background:var(--cream);color:var(--ink)}
+.addrow input:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 3px var(--gold)}
+.btn.solid{background:var(--teal);color:var(--white)}
+.btn.solid:hover{background:var(--teal-dark);color:var(--white)}
+.lst{list-style:none;padding:0;display:grid;gap:8px;margin-bottom:18px}
+.lst li{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;background:var(--tint-2);border-radius:14px;padding:12px 16px;font-size:16px}
+.lst li.grp{background:none;padding:6px 0 0;font:700 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--teal-mid)}
+.lst li.empty{color:#46626B;font-style:italic;justify-content:center}
+.lst button{flex:none;border:0;background:none;color:var(--teal);font:700 14px var(--sans);cursor:pointer;padding:2px 6px;border-radius:6px}
+.lst button:hover{background:var(--tint)}
+.panel textarea{width:100%;font:16px var(--sans);padding:14px 18px;border:2px solid rgba(15,76,92,.3);border-radius:16px;background:var(--cream);color:var(--ink);resize:vertical;margin-bottom:6px}
+.panel textarea:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 3px var(--gold)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.next{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.add{font:700 13px var(--sans);padding:8px 14px;border-radius:99px;border:2px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer;transition:background .15s}
+.add:hover{background:var(--tint)}
+.add[aria-pressed="true"]{background:var(--teal);color:var(--white)}
+.checker{margin-top:22px;background:var(--tint-2);border:1px dashed var(--teal-mid);border-radius:var(--r);padding:24px}
+.checker h4{font:600 22px var(--serif);color:var(--teal);margin-bottom:4px}
+.checker .sub{font-size:14px;color:#46626B;margin-bottom:14px}
+.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.chip{display:flex;gap:12px;align-items:center;background:var(--white);border:2px solid rgba(15,76,92,.2);border-radius:14px;padding:12px 14px;cursor:pointer;font-size:15px;transition:border-color .15s,background .15s}
+.chip:hover{border-color:var(--teal-mid)}
+.chip input{width:20px;height:20px;accent-color:var(--teal);flex:none;margin:0}
+.chip:has(input:checked){border-color:var(--teal);background:var(--tint)}
+.verdict{margin-top:16px;padding:16px 20px;border-radius:14px;font-weight:500;background:var(--white);border-left:6px solid var(--teal-mid)}
+.verdict.warn{border-left-color:var(--gold);background:#FFF6DC}
+.verdict.good{border-left-color:var(--teal)}
+.script{margin-top:20px;background:var(--tint);border-radius:var(--r);padding:26px 30px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
+.script h4{font:700 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--teal-mid);margin-bottom:8px}
+.script q{display:block;font:500 20px/1.4 var(--serif);color:var(--ink);quotes:none;margin-top:4px}
+.script>div{flex:1 1 380px}
+#printarea{display:none}
+body.print-list nav,body.print-list header,body.print-list main,body.print-list footer,body.print-list #bar{display:none!important}
+body.print-list #printarea{display:block;padding:24px;font-size:13pt;color:#000;background:#fff}
+#printarea h1{font-size:26pt;color:#000;margin-bottom:10px}
+#printarea h2{font-size:15pt;color:#000;margin:18px 0 6px}
+#printarea li{margin:6px 0}
+@media print{.js .rv{opacity:1!important;transform:none!important}#bar,.add,.checker{display:none!important}.panel{border:1px solid #999}}
+/* print */
+@media print{
+  nav,.hero::before,.hero::after,.tools,.btns,.skip{display:none!important}
+  body{background:#fff;font-size:12pt}
+  .hero{background:#fff;color:#000;padding:20px 0}.hero h1,.tag,.hero p.lead,.eyebrow{color:#000}
+  .trust{display:none}
+  section{padding:24px 0}.facts,.sources{background:#fff}
+  .fact,.qs li,.info div,.card{break-inside:avoid;box-shadow:none}
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:1.0625rem;line-height:1.6}
-a{color:var(--link)}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#1B2B30;padding:.6rem 1rem;z-index:10;font-weight:700}
-.skip:focus{left:0}
-header.top{background:var(--teal);color:var(--cream)}
-.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
-.brand{display:flex;align-items:center;gap:.75rem;padding:1rem 0}
-.brand svg{width:46px;height:46px;flex:none}
-.brand span{font-family:var(--serif);font-weight:700;font-size:1.6rem}
-.hero{padding:1.5rem 0 3rem}
-h1{font-family:var(--serif);font-size:clamp(2rem,7vw,3.1rem);line-height:1.1;margin:.25rem 0 1rem;color:var(--cream)}
-.slogan{font-family:var(--serif);font-weight:700;color:var(--gold);font-size:1.35rem;margin:0 0 1rem}
-.hero p{max-width:38rem;margin:0 0 1.5rem}
-.btns{display:flex;flex-wrap:wrap;gap:.75rem}
-.btn{display:inline-block;border:0;border-radius:999px;padding:.8rem 1.4rem;font:700 1rem var(--sans);text-decoration:none;cursor:pointer;min-height:48px}
-.btn.primary{background:var(--clay);color:#fff}
-.btn.ghost{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 2px var(--cream)}
-.btn.line{background:var(--surface);color:var(--head);box-shadow:inset 0 0 0 2px var(--line)}
-main section{padding:2.5rem 0 .5rem}
-h2{font-family:var(--serif);font-size:1.75rem;line-height:1.2;color:var(--head);margin:0 0 .75rem}
-h3{font-size:1.1rem;margin:0 0 .25rem}
-.card{background:var(--surface);border-radius:20px;padding:1.25rem 1.4rem;margin:0 0 1rem;box-shadow:0 1px 0 var(--line)}
-.card.mist{background:var(--surface2)}
-ol.q{list-style:none;margin:1rem 0;padding:0;counter-reset:q}
-ol.q li{counter-increment:q;display:flex;gap:1rem;align-items:flex-start;background:var(--surface);border-radius:18px;padding:1rem 1.2rem;margin:0 0 .75rem}
-ol.q li::before{content:counter(q);flex:none;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--clay);color:#fff;font:700 1.2rem var(--serif);display:flex;align-items:center;justify-content:center}
-.small{font-size:.95rem}
-.src{font-size:.9rem;margin:.4rem 0 0}
-.next{margin:.5rem 0 0;font-weight:600}
-dl.info{margin:0;display:grid;grid-template-columns:7.5rem 1fr;gap:.6rem 1rem}
-dl.info dt{font-weight:700;color:var(--head)}
-dl.info dd{margin:0}
-@media (max-width:30rem){dl.info{grid-template-columns:1fr;gap:.1rem}dl.info dd{margin-bottom:.7rem}}
-.status{min-height:1.5rem;font-weight:700;color:var(--head);margin:.5rem 0 0}
-details{background:var(--surface);border-radius:18px;padding:.9rem 1.2rem;margin:0 0 .75rem}
-summary{cursor:pointer;font-weight:700}
-footer{margin-top:3rem;background:var(--teal);color:var(--cream);padding:2rem 0 2.5rem;font-size:.95rem}
-footer a{color:var(--gold)}
-.sources li{margin:0 0 .5rem}
-.sources{padding-left:1.2rem}
-@media print{header.top .btns,.btns,.skip,button{display:none!important}body{background:#fff;color:#000}.card,ol.q li,details{box-shadow:none;border:1px solid #999}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
+<div id="bar" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to main content</a>
-<header class="top">
-  <div class="wrap">
-    <div class="brand" aria-label="Ask First">
-      <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect x="4" y="6" width="56" height="42" rx="13" fill="#FFF8F0"/><path d="M14 46L8 60L28 46Z" fill="#FFF8F0"/><text x="32" y="38" font-family="Georgia,serif" font-size="32" font-weight="700" text-anchor="middle" fill="#0F4C5C">?</text></svg>
-      <span>Ask First</span>
-    </div>
-    <div class="hero">
-      <h1>A GLP-1 decision is a medical decision.</h1>
-      <p class="slogan">Ask first. Decide informed.</p>
-      <p>If you are curious about a GLP-1 medicine or already use one, you deserve clear information and a conversation with a qualified health professional. No judgment. Your decision, informed.</p>
-      <div class="btns">
-        <a class="btn primary" href="#questions">See the five questions</a>
-        <a class="btn ghost" href="#baylor">Where to start at Baylor</a>
-      </div>
+
+<nav aria-label="Primary"><div class="wrap">
+  <a class="brand" href="#top"><i aria-hidden="true">?</i>Ask First</a>
+  <div class="links">
+    <a href="#questions">Questions</a><a href="#facts">Facts</a><a href="#baylor">Baylor</a><a href="#support">Support</a><a href="#sources">Sources</a>
+    <a class="pill" href="#mylist">My list <span class="badge" id="cnt">5</span></a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <span class="eyebrow">A student health communication project</span>
+  <h1>A GLP-1 decision is a medical decision.</h1>
+  <p class="tag">Ask first. Decide informed.</p>
+  <p class="lead">If you are curious about a GLP-1 medicine or already use one, you deserve clear information and a conversation with a qualified health professional. No judgment. Your decision, informed.</p>
+  <div class="btns"><a class="btn gold" href="#questions">See the five questions</a><a class="btn ghost" href="#baylor">Where to start at Baylor</a></div>
+  <div class="trust"><span>Every fact has a source</span><span>No personal details needed</span><span>No judgment</span></div>
+</div></header>
+
+<main id="main">
+
+<section id="questions"><div class="wrap">
+  <div class="kick">Bring these with you</div>
+  <h2>Five questions to bring</h2>
+  <p class="lede">Bring these to a qualified professional, such as a doctor, a nurse practitioner, or a clinician at Baylor Health Services. Write down the answers or bring a friend.</p>
+  <ol class="qs" id="qlist">
+    <li><label class="qlab"><span class="q-text">Is this medicine appropriate for my health history and goals?</span><input type="checkbox" checked aria-label="Bring this question"></label></li>
+    <li><label class="qlab"><span class="q-text">What benefits, side effects, and risks should I understand, and what monitoring would I need?</span><input type="checkbox" checked aria-label="Bring this question"></label></li>
+    <li><label class="qlab"><span class="q-text">How might my health conditions or other medicines affect this decision?</span><input type="checkbox" checked aria-label="Bring this question"></label></li>
+    <li><label class="qlab"><span class="q-text">What would it cost, and what coverage or access options should I ask about?</span><input type="checkbox" checked aria-label="Bring this question"></label></li>
+    <li><label class="qlab"><span class="q-text">If I start, what follow-up and longer-term plan should I discuss, including what happens if I stop?</span><input type="checkbox" checked aria-label="Bring this question"></label></li>
+  </ol>
+  <p class="hint">Tap the boxes to choose which questions you want to bring. You can add your own, too.</p>
+  <div class="panel" id="mylist">
+    <h3>My visit list</h3>
+    <p class="sub">Your checked questions, any next steps you add from the facts below, and anything of your own. It stays on this page and is not saved or sent anywhere.</p>
+    <form class="addrow" id="addform"><label class="sr" for="own">Add your own question</label><input id="own" type="text" maxlength="200" placeholder="Add your own question or note to ask..." autocomplete="off"><button class="btn solid" type="submit">Add</button></form>
+    <ul class="lst" id="listout" aria-live="polite"></ul>
+    <label class="sr" for="notes">Notes for your visit</label>
+    <textarea id="notes" rows="3" placeholder="Notes for your visit (optional)"></textarea>
+    <div class="tools" style="margin-top:14px">
+      <button class="btn solid" id="copy" type="button">Copy my list</button>
+      <button class="btn line" id="printlist" type="button">Print my list</button>
+      <button class="btn line" id="print" type="button">Print this page</button>
+      <button class="btn line" id="reset" type="button">Reset</button>
+      <span class="toast" id="toast" role="status" aria-live="polite"></span>
     </div>
   </div>
-</header>
+</div></section>
 
-<main id="main" class="wrap">
-  <section id="questions" aria-labelledby="qh">
-    <h2 id="qh">Five questions to bring</h2>
-    <p>Bring these to a qualified professional, such as a doctor, a nurse practitioner, or a clinician at Baylor Health Services. Write down the answers or bring a friend.</p>
-    <ol class="q" id="qlist">
-      <li>Is this medicine appropriate for my health history and goals?</li>
-      <li>What benefits, side effects, and risks should I understand, and what monitoring would I need?</li>
-      <li>How might my health conditions or other medicines affect this decision?</li>
-      <li>What would it cost, and what coverage or access options should I ask about?</li>
-      <li>If I start, what follow-up and longer-term plan should I discuss, including what happens if I stop?</li>
-    </ol>
-    <div class="btns">
-      <button class="btn primary" id="copy" type="button">Copy the questions</button>
-      <button class="btn line" id="print" type="button">Print this page</button>
-    </div>
-    <p class="status" id="status" role="status" aria-live="polite"></p>
-  </section>
+<section class="facts" id="facts"><div class="wrap">
+  <div class="kick">Before you decide</div>
+  <h2>What to know first</h2>
+  <p class="lede">Each fact has a source. The trial numbers come from supervised studies and do not describe what will happen to any one person.</p>
+  <div class="grid">
 
-  <section id="facts" aria-labelledby="fh">
-    <h2 id="fh">What to know first</h2>
-    <p>Each fact has a source. The trial numbers come from supervised studies and do not describe what will happen to any one person.</p>
-
-    <div class="card">
-      <h3>1. Approved GLP-1s have specific uses</h3>
+    <article class="fact"><div class="n">Fact 1</div><h3>Approved GLP-1s have specific uses</h3>
       <p>Approved GLP-1 medicines are prescription drugs for specific uses in qualifying patients. For example, Wegovy is approved for long-term weight management in adults with obesity, or with overweight and at least one weight-related condition.</p>
       <p class="src">Source: <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218316s007lbl.pdf">FDA (2026)</a></p>
-      <p class="next">Next step: ask whether it fits your health.</p>
-    </div>
-    <div class="card">
-      <h3>2. Side effects are common</h3>
+      <div class="next"><div><b>Next step:</b> ask whether it fits your health.</div><button class="add" type="button" data-add="Ask whether it fits your health." aria-pressed="false">+ Add to my list</button></div></article>
+
+    <article class="fact"><div class="n">Fact 2</div><h3>Side effects are common</h3>
+      <span class="big"><span data-count="74.2" data-suf="%">74.2%</span><small>had stomach-related side effects</small></span>
       <p>In the STEP 1 trial, 74.2% of people taking semaglutide had stomach-related side effects, and 4.5% stopped treatment because of severe symptoms, even though they were medically monitored.</p>
       <p class="src">Source: <a href="https://doi.org/10.1056/NEJMoa2032183">Wilding et al. (2021)</a></p>
-      <p class="next">Next step: ask what to expect and how it would be monitored.</p>
-    </div>
-    <div class="card">
-      <h3>3. Stopping matters too</h3>
+      <div class="next"><div><b>Next step:</b> ask what to expect and how it would be monitored.</div><button class="add" type="button" data-add="Ask what to expect and how it would be monitored." aria-pressed="false">+ Add to my list</button></div></article>
+
+    <article class="fact"><div class="n">Fact 3</div><h3>Stopping matters too</h3>
+      <span class="big">⅔<small>of lost weight regained within a year of stopping</small></span>
       <p>In a follow-up of STEP 1, participants regained about two-thirds of the weight they had lost within a year of stopping. Baylor nutrition faculty also note that rapid weight loss can include a substantial share of muscle.</p>
       <p class="src">Sources: <a href="https://doi.org/10.1111/dom.14725">Wilding et al. (2022)</a>; <a href="https://baylorlariat.com/2024/11/13/losing-weight-on-ozempic-is-risky-baylor-experts-warn">Schoch &amp; Dulock (2024)</a></p>
-      <p class="next">Next step: ask what a plan for stopping looks like before you start.</p>
-    </div>
-    <div class="card">
-      <h3>4. The source matters</h3>
+      <div class="next"><div><b>Next step:</b> ask what a plan for stopping looks like before you start.</div><button class="add" type="button" data-add="Ask what a plan for stopping looks like before you start." aria-pressed="false">+ Add to my list</button></div></article>
+
+    <article class="fact"><div class="n">Fact 4</div><h3>The source matters</h3>
       <p>Compounded versions are not FDA-reviewed for safety, effectiveness, or quality, and the FDA has reported dosing errors with compounded injectable semaglutide, some needing medical care.</p>
       <p class="src">Source: <a href="https://www.fda.gov/drugs/human-drug-compounding/fda-alerts-health-care-providers-compounders-and-patients-dosing-errors-associated-compounded">FDA (2024)</a></p>
-      <p class="next">Next step: ask where to get a medicine from a safe, regulated source.</p>
-    </div>
-    <div class="card">
-      <h3>5. A viral post is not a medical source</h3>
+      <div class="next"><div><b>Next step:</b> ask where to get a medicine from a safe, regulated source.</div><button class="add" type="button" data-add="Ask where to get a medicine from a safe, regulated source." aria-pressed="false">+ Add to my list</button></div></article>
+
+    <article class="fact wide"><div class="n">Fact 5</div><h3>A viral post is not a medical source</h3>
       <p>In an analysis of semaglutide content, Instagram offered the least medical information of the platforms studied, and most Instagram and TikTok posts came from non-clinicians.</p>
       <p class="src">Source: <a href="https://doi.org/10.1007/s00210-025-04403-5">Propfe &amp; Seifert (2026)</a></p>
-      <p class="next">Next step: look for who is behind a claim.</p>
-    </div>
-  </section>
+      <div class="next"><div><b>Next step:</b> look for who is behind a claim.</div><button class="add" type="button" data-add="Look for who is behind a claim." aria-pressed="false">+ Add to my list</button></div>
+      <div class="checker"><h4>Check a post</h4><p class="sub">Thinking about something you saw online? Tick what applies. This is a quick media-literacy check, not a medical judgment.</p>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" data-v="good">The poster is a licensed health professional</label>
+          <label class="chip"><input type="checkbox" data-v="good">They name a study, label, or other source I can check</label>
+          <label class="chip"><input type="checkbox" data-v="flag">They are selling or promoting a product</label>
+          <label class="chip"><input type="checkbox" data-v="flag">They suggest skipping a doctor or a prescription</label>
+        </div>
+        <div class="verdict" id="verdict" role="status" aria-live="polite">Tick anything that applies to see a suggestion.</div></div></article>
 
-  <section id="baylor" aria-labelledby="bh">
-    <h2 id="bh">Where to start at Baylor</h2>
-    <div class="card mist">
-      <h3>Baylor Health Services</h3>
-      <dl class="info">
-        <dt>Book</dt><dd>Call <a href="tel:+12547101010">(254) 710-1010</a> or book online through the Health Portal. <a href="https://healthservices.web.baylor.edu/services/appointments">How to schedule</a>. Say you have GLP-1 questions so the right visit is scheduled.</dd>
-        <dt>Hours</dt><dd>Fall and spring: Monday to Friday 8 a.m. to 5 p.m., Saturday 9 a.m. to 1 p.m. Summer: Monday to Friday 8 a.m. to 5 p.m.</dd>
-        <dt>Where</dt><dd>McLane Student Life Center, 2nd Floor, 209 Speight Ave.</dd>
-        <dt>Cost</dt><dd>Visit charges are estimates that depend on the visit and your insurance. New patient visits are listed at $117 to $318 and established patient visits at $62 to $215. <a href="https://healthservices.web.baylor.edu/services/common-charges">See common charges</a>.</dd>
-        <dt>Dietitians</dt><dd>Dietitians help with food and body image concerns, and a first visit is 60 minutes. <a href="https://healthservices.web.baylor.edu/services/medical-nutrition-services">About medical nutrition services</a>.</dd>
-      </dl>
-      <p class="small">Health Services does not say on its website whether it prescribes GLP-1 medicines, so ask when you book. You can also bring these questions to your own doctor or primary care provider. Health Services says it is not a certified eating disorder care facility.</p>
-    </div>
-  </section>
+  </div>
+</div></section>
 
-  <section id="already" aria-labelledby="ah">
-    <h2 id="ah">Already taking a GLP-1?</h2>
-    <p>Do not start, stop, or change a medicine based on this page. Contact the professional who prescribed it with your questions. The five questions above still apply, especially monitoring and what happens if you stop.</p>
-  </section>
+<section id="baylor"><div class="wrap">
+  <div class="kick">Local care</div>
+  <h2>Where to start at Baylor</h2>
+  <p class="lede">Baylor Health Services</p>
+  <div class="info">
+    <div><h4>Book</h4><a class="phone" href="tel:+12547101010">(254) 710-1010</a><p>Call or book online through the Health Portal. <a href="https://healthservices.web.baylor.edu/services/appointments">How to schedule</a>. Say you have GLP-1 questions so the right visit is scheduled.</p></div>
+    <div><h4>Hours</h4><p>Fall and spring: Monday to Friday 8 a.m. to 5 p.m., Saturday 9 a.m. to 1 p.m. Summer: Monday to Friday 8 a.m. to 5 p.m.</p></div>
+    <div><h4>Where</h4><p>McLane Student Life Center, 2nd Floor, 209 Speight Ave.</p></div>
+    <div><h4>Cost</h4><p>Visit charges are estimates that depend on the visit and your insurance. New patient visits are listed at $117 to $318 and established patient visits at $62 to $215. <a href="https://healthservices.web.baylor.edu/services/common-charges">See common charges</a>.</p></div>
+    <div><h4>Dietitians</h4><p>Dietitians help with food and body image concerns, and a first visit is 60 minutes. <a href="https://healthservices.web.baylor.edu/services/medical-nutrition-services">About medical nutrition services</a>.</p></div>
+  </div>
+  <div class="script"><div><h4>What to say when you call or book</h4><q>“I have GLP-1 questions.”</q><q>“Do you prescribe GLP-1 medicines, or can you help me figure out where to start?”</q></div><button class="btn line" id="copyscript" type="button">Copy script</button></div>
+  <p class="note"><strong>Good to know:</strong> Health Services does not say on its website whether it prescribes GLP-1 medicines, so ask when you book. You can also bring these questions to your own doctor or primary care provider. Health Services says it is not a certified eating disorder care facility.</p>
+</div></section>
 
-  <section id="support" aria-labelledby="sh">
-    <h2 id="sh">Stress about food or your body?</h2>
-    <div class="card">
-      <p>You can talk with a licensed therapist at the <a href="https://www.allianceforeatingdisorders.com/find-treatment/">National Alliance for Eating Disorders</a>. Free helpline: <a href="tel:+18666621235">866-662-1235</a> (Monday to Friday, 9 a.m. to 7 p.m. ET).</p>
-      <p><strong>In crisis? Call or text <a href="tel:988">988</a>.</strong></p>
-      <p class="small">You do not need to share personal details with anyone to use this page.</p>
-    </div>
-  </section>
+<section id="support" style="padding-top:0"><div class="wrap">
+  <div class="two">
+    <div class="card"><h2>Already taking a GLP-1?</h2>
+      <p>Do not start, stop, or change a medicine based on this page. Contact the professional who prescribed it with your questions. The five questions above still apply, especially monitoring and what happens if you stop.</p></div>
+    <div class="card dark"><h2>Stress about food or your body?</h2>
+      <p>You can talk with a licensed therapist at the <a href="https://www.allianceforeatingdisorders.com/find-treatment/">National Alliance for Eating Disorders</a>.</p>
+      <p style="margin-top:12px">Free helpline:<br><a class="helpline" href="tel:+18666621235">866-662-1235</a><br><span style="font-size:14px">Monday to Friday, 9 a.m. to 7 p.m. ET</span></p></div>
+  </div>
+  <div class="crisis"><strong>In crisis? Call or text</strong><a href="tel:988">988</a></div>
+  <p class="privacy">You do not need to share personal details with anyone to use this page.</p>
+</div></section>
 
-  <section id="refs" aria-labelledby="rh">
-    <h2 id="rh">Sources</h2>
-    <ol class="sources small">
-      <li>Baylor University Health Services. (n.d.). <a href="https://healthservices.web.baylor.edu/services/appointments">Appointments</a>; <a href="https://healthservices.web.baylor.edu/services/medical-nutrition-services">Medical nutrition services</a>. Baylor University Health Services. (2026, April 16). <a href="https://healthservices.web.baylor.edu/services/common-charges">Common charges</a>.</li>
-      <li>National Alliance for Eating Disorders. (2023, April 14). <a href="https://www.allianceforeatingdisorders.com/what-is-an-eating-disorder-helpline">What is an eating disorder helpline?</a></li>
-      <li>Propfe, L. E., &amp; Seifert, R. (2026). Misrepresentation of semaglutide in social media. <em>Naunyn-Schmiedeberg’s Archives of Pharmacology, 399</em>(1), 815–832. <a href="https://doi.org/10.1007/s00210-025-04403-5">https://doi.org/10.1007/s00210-025-04403-5</a></li>
-      <li>Schoch, E., &amp; Dulock, R. (2024, November 13). Losing weight on Ozempic is risky, Baylor experts warn. <em>The Baylor Lariat</em>. <a href="https://baylorlariat.com/2024/11/13/losing-weight-on-ozempic-is-risky-baylor-experts-warn">Link</a></li>
-      <li>U.S. Food and Drug Administration. (2024). <a href="https://www.fda.gov/drugs/human-drug-compounding/fda-alerts-health-care-providers-compounders-and-patients-dosing-errors-associated-compounded">FDA alerts health care providers, compounders and patients of dosing errors associated with compounded injectable semaglutide products</a>.</li>
-      <li>U.S. Food and Drug Administration. (2026). <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218316s007lbl.pdf">Wegovy (semaglutide) injection: Prescribing information</a>.</li>
-      <li>Wilding, J. P. H., et al. (2021). Once-weekly semaglutide in adults with overweight or obesity. <em>The New England Journal of Medicine, 384</em>(11), 989–1002. <a href="https://doi.org/10.1056/NEJMoa2032183">https://doi.org/10.1056/NEJMoa2032183</a></li>
-      <li>Wilding, J. P. H., et al. (2022). Weight regain and cardiometabolic effects after withdrawal of semaglutide: The STEP 1 trial extension. <em>Diabetes, Obesity and Metabolism, 24</em>(8), 1553–1564. <a href="https://doi.org/10.1111/dom.14725">https://doi.org/10.1111/dom.14725</a></li>
-    </ol>
-  </section>
+<section class="sources" id="sources"><div class="wrap">
+  <div class="kick">References</div>
+  <h2>Sources</h2>
+  <ol style="margin-top:20px">
+    <li>Baylor University Health Services. (n.d.). <a href="https://healthservices.web.baylor.edu/services/appointments">Appointments</a>; <a href="https://healthservices.web.baylor.edu/services/medical-nutrition-services">Medical nutrition services</a>. Baylor University Health Services. (2026, April 16). <a href="https://healthservices.web.baylor.edu/services/common-charges">Common charges</a>.</li>
+    <li>National Alliance for Eating Disorders. (2023, April 14). <a href="https://www.allianceforeatingdisorders.com/what-is-an-eating-disorder-helpline">What is an eating disorder helpline?</a></li>
+    <li>Propfe, L. E., &amp; Seifert, R. (2026). Misrepresentation of semaglutide in social media. <i>Naunyn-Schmiedeberg’s Archives of Pharmacology, 399</i>(1), 815–832. <a href="https://doi.org/10.1007/s00210-025-04403-5">https://doi.org/10.1007/s00210-025-04403-5</a></li>
+    <li>Schoch, E., &amp; Dulock, R. (2024, November 13). Losing weight on Ozempic is risky, Baylor experts warn. <i>The Baylor Lariat</i>. <a href="https://baylorlariat.com/2024/11/13/losing-weight-on-ozempic-is-risky-baylor-experts-warn">Link</a></li>
+    <li>U.S. Food and Drug Administration. (2024). <a href="https://www.fda.gov/drugs/human-drug-compounding/fda-alerts-health-care-providers-compounders-and-patients-dosing-errors-associated-compounded">FDA alerts health care providers, compounders and patients of dosing errors associated with compounded injectable semaglutide products</a>.</li>
+    <li>U.S. Food and Drug Administration. (2026). <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218316s007lbl.pdf">Wegovy (semaglutide) injection: Prescribing information</a>.</li>
+    <li>Wilding, J. P. H., et al. (2021). Once-weekly semaglutide in adults with overweight or obesity. <i>The New England Journal of Medicine, 384</i>(11), 989–1002. <a href="https://doi.org/10.1056/NEJMoa2032183">https://doi.org/10.1056/NEJMoa2032183</a></li>
+    <li>Wilding, J. P. H., et al. (2022). Weight regain and cardiometabolic effects after withdrawal of semaglutide: The STEP 1 trial extension. <i>Diabetes, Obesity and Metabolism, 24</i>(8), 1553–1564. <a href="https://doi.org/10.1111/dom.14725">https://doi.org/10.1111/dom.14725</a></li>
+  </ol>
+</div></section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p><strong>Ask first. Decide informed.</strong></p>
-    <p>Educational information, not medical advice. Ask First is a student health communication project. It is not an official Baylor University or Baylor Health Services page. Last updated November 2026.</p>
-  </div>
-</footer>
+<footer><div class="wrap">
+  <div class="motto">Ask first. Decide informed.</div>
+  <p>Educational information, not medical advice. Ask First is a student health communication project. It is not an official Baylor University or Baylor Health Services page. Last updated November 2026.</p>
+</div></footer>
 
+<div id="printarea" aria-hidden="true"></div>
 <script>
-(function(){
-  var status=document.getElementById('status');
-  function say(m){status.textContent=m;setTimeout(function(){status.textContent='';},4000);}
-  document.getElementById('copy').addEventListener('click',function(){
-    var items=[].slice.call(document.querySelectorAll('#qlist li')).map(function(li,i){return (i+1)+'. '+li.textContent.trim();});
-    var text='Questions to bring to a qualified professional (Ask First)\n'+items.join('\n');
-    function fallback(){var t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');say('Copied. Paste the questions into your notes.');}catch(e){say('Could not copy. Select the list and copy it by hand.');}document.body.removeChild(t);}
-    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(function(){say('Copied. Paste the questions into your notes.');},fallback);}else{fallback();}
-  });
-  document.getElementById('print').addEventListener('click',function(){window.print();});
-})();
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+document.documentElement.classList.add('js');
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),2200)};
+async function copy(txt,msg){try{await navigator.clipboard.writeText(txt);toast(msg||'Copied!')}catch(e){const a=document.createElement('textarea');a.value=txt;document.body.appendChild(a);a.select();try{document.execCommand('copy');toast(msg||'Copied!')}catch(_){toast('Select and copy manually')}a.remove()}}
+
+/* ---- visit list ---- */
+let extras=[]; // {text, own:boolean}
+const qItems=()=>$$('#qlist li').filter(li=>li.querySelector('input').checked).map(li=>li.querySelector('.q-text').textContent);
+function render(){
+  const qs=qItems(),ul=$('#listout');ul.innerHTML='';
+  const mk=(c,t)=>{const l=document.createElement('li');if(c)l.className=c;l.textContent=t;return l};
+  if(!qs.length&&!extras.length){ul.appendChild(mk('empty','Your list is empty. Check a question above or add your own.'))}
+  if(qs.length){ul.appendChild(mk('grp','Questions to ask'));qs.forEach((q,i)=>ul.appendChild(mk('',(i+1)+'. '+q)))}
+  if(extras.length){ul.appendChild(mk('grp','Next steps and my own'));
+    extras.forEach((e,i)=>{const l=mk('',e.text);const b=document.createElement('button');b.type='button';b.textContent='Remove';b.setAttribute('aria-label','Remove: '+e.text);b.onclick=()=>{extras.splice(i,1);syncAdd();render()};l.appendChild(b);ul.appendChild(l)})}
+  $('#cnt').textContent=qs.length+extras.length;
+}
+const syncAdd=()=>$$('.add').forEach(b=>b.setAttribute('aria-pressed',extras.some(e=>e.text===b.dataset.add)?'true':'false'));
+function plain(){
+  const qs=qItems(),n=$('#notes').value.trim();
+  let t='Ask First: my visit list\n';
+  if(qs.length)t+='\nQuestions to ask:\n'+qs.map((q,i)=>(i+1)+'. '+q).join('\n')+'\n';
+  if(extras.length)t+='\nNext steps and my own:\n'+extras.map(e=>'- '+e.text).join('\n')+'\n';
+  if(n)t+='\nNotes:\n'+n+'\n';
+  return t;
+}
+function buildPrint(){
+  const p=$('#printarea');p.innerHTML='';const h=(tag,t)=>{const e=document.createElement(tag);e.textContent=t;p.appendChild(e);return e};
+  h('h1','Ask First: my visit list');
+  const list=(title,arr,ord)=>{if(!arr.length)return;h('h2',title);const l=document.createElement(ord?'ol':'ul');arr.forEach(x=>{const li=document.createElement('li');li.textContent=x;l.appendChild(li)});p.appendChild(l)};
+  list('Questions to ask',qItems(),true);list('Next steps and my own',extras.map(e=>e.text),false);
+  const n=$('#notes').value.trim();if(n){h('h2','Notes');h('p',n).style.whiteSpace='pre-wrap'}
+  h('p','Educational information, not medical advice. jenniferotele.github.io/ask-first').style.cssText='margin-top:24px;font-size:10pt';
+}
+$$('#qlist input').forEach(i=>i.addEventListener('change',()=>{i.closest('li').classList.toggle('off',!i.checked);render()}));
+$$('.add').forEach(b=>b.addEventListener('click',()=>{
+  const t=b.dataset.add,i=extras.findIndex(e=>e.text===t);
+  if(i>-1){extras.splice(i,1)}else{extras.push({text:t});toast('Added to your list')}
+  syncAdd();render()}));
+$('#addform').addEventListener('submit',e=>{e.preventDefault();const v=$('#own').value.trim();if(!v)return;extras.push({text:v,own:true});$('#own').value='';render()});
+$('#copy').onclick=()=>copy(plain(),'List copied!');
+$('#print').onclick=()=>window.print();
+$('#printlist').onclick=()=>{buildPrint();document.body.classList.add('print-list');window.print()};
+addEventListener('afterprint',()=>document.body.classList.remove('print-list'));
+$('#reset').onclick=()=>{extras=[];$('#notes').value='';$$('#qlist input').forEach(i=>{i.checked=true;i.closest('li').classList.remove('off')});syncAdd();render();toast('List reset')};
+$('#copyscript').onclick=()=>copy('I have GLP-1 questions.\nDo you prescribe GLP-1 medicines, or can you help me figure out where to start?','Script copied!');
+render();
+
+/* ---- post checker ---- */
+const verdict=$('#verdict');
+function check(){
+  const boxes=$$('.chip input'),good=boxes.filter(b=>b.checked&&b.dataset.v==='good').length,flag=boxes.filter(b=>b.checked&&b.dataset.v==='flag').length;
+  verdict.className='verdict';
+  if(!boxes.some(b=>b.checked)){verdict.textContent='Tick anything that applies to see a suggestion.';return}
+  if(flag){verdict.classList.add('warn');verdict.textContent='Pause on this one. Selling something or steering you away from a doctor are reasons to take the claim to a qualified professional before acting on it.'}
+  else if(good===2){verdict.classList.add('good');verdict.textContent='Better signs. Still check the source yourself and bring the claim to your own professional.'}
+  else{verdict.textContent='Not enough to go on yet. Look for who is behind the claim and whether you can check the source.'}
+}
+$$('.chip input').forEach(b=>b.addEventListener('change',check));
+
+/* ---- progress bar, scrollspy, reveal, count-up ---- */
+const bar=$('#bar'),links=$$('.links a[href^="#"]:not(.pill)'),secs=links.map(a=>$(a.getAttribute('href')));
+function onScroll(){
+  const h=document.documentElement,max=h.scrollHeight-innerHeight;bar.style.width=(max>0?scrollY/max*100:0)+'%';
+  let cur=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<innerHeight*.4)cur=i});
+  links.forEach((a,i)=>a.classList.toggle('on',i===cur));
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.fact,.info>div,.card,.qs li,.crisis,.script,.panel,.checker').forEach(el=>{el.classList.add('rv');io.observe(el)});
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);if(reduce)return;
+  const el=e.target,end=parseFloat(el.dataset.count),suf=el.dataset.suf||'',t0=performance.now();
+  (function f(t){const p=Math.min((t-t0)/900,1),v=end*(1-Math.pow(1-p,3));el.textContent=v.toFixed(1)+suf;if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+$$('[data-count]').forEach(el=>co.observe(el));
 </script>
 </body>
 </html>
